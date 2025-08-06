@@ -1,0 +1,100 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    padding: 16px;
+    background: #9aacd3;
+    box-shadow: 0px 1px 3px -2px black;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+.nav-logo p{
+    color: black;
+    font-size: 38px;
+    font-weight: 600px;
+}
+.nav-menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    columns: #626262;
+    font-weight: 500px
+}
+.nav-menu li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.nav-menu hr{
+    border: none;
+    width: 80%;
+    height: 5px;
+    background-color: red;
+    border-radius: 10px;
+}
+.nav-login-cart{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+.nav-login-cart button{
+    width: 157px;
+    height: 58px;
+    outline: none;
+    border: 1px solid #7a7a7a;
+    border-radius: 75px;
+    color: #515151;
+    font-size: 20px;
+    font-weight: 800px;
+    background-color: rgb(47, 158, 13);
+    cursor: pointer;
+    color: white;
+}
+.nav-login-cart button:active{
+    background-color: #1d8b2c;
+}
+.nav-login-cart button:hover{
+    background-color: #377416;
+}
+.nav-cart-count{
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -36px;
+    margin-left: -47px;
+    border-radius: 11px;
+    font-size: 14px;
+    font: bold;
+    background-color: rgb(228, 7, 7);
+    color:white;
+}
+
+@media(max-width:1024px)
+{
+    .navbar{
+        padding: 12px 30px;
+    }
+    .nav-menu{
+        gap: 20px;
+        font-size: 14px;
+    }
+    .nav-menu hr{
+        width: 60%;
+    }
+    .nav-login-cart button{
+    width: 100px;
+    height: 40px;
+    }
+    .nav-login-cart img{
+      width: 30px;
+    }
+}

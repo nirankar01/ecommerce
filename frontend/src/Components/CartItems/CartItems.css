@@ -1,0 +1,131 @@
+.cartitems {
+    margin: 100px 170px;
+}
+
+.cartitems hr {
+    height: 3px;
+    background: #e2e2e2;
+    border: 0;
+}
+
+.cartitem-format-main {
+    display: flex;
+    grid-template-columns: 0.5fr, 2fr, 1fr, 1fr, 1fr, 1fr;
+    align-items: center;
+    gap: 220px;
+    padding: 20px 0px;
+    color: #454545;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.cartitem-format {
+    display: flex;
+    gap: 60px;
+    font-size: 17px;
+    padding: 15px;
+    font-weight: 500;
+}
+.img2{
+    margin-left: 250px;
+     height: 30px;
+    width: 40px;
+    padding: 3px;
+}
+
+.cartitem-product-icon {
+    height: 70px;
+}
+
+.cartitem-remove-icon {
+    width: 15px;
+    margin: 0px 40px;
+    cursor: pointer;
+}
+
+.cartitems-quantity {
+    border: 2px solid #ebebeb;
+    background: #fff;
+    padding: 2px;
+    width: 80px;
+    font: bold;
+    margin-left:150px ;
+}
+.total{
+    margin-left: 180px;
+}
+
+.cartitem-down {
+    display: flex;
+    margin: 100px 0px;
+}
+
+.cartitem-total {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 40px;
+}
+
+.cartitem-total-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+
+.cartitem-total button {
+    width: 262px;
+    height: 58px;
+    outline: none;
+    background: #ff5a5a;
+    border: none;
+    border-radius: 14px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cartitem-promocode {
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.cartitem-promocode p {
+    color: #555;
+}
+
+.cartitem-promobox {
+    width: 490px;
+    margin-top: 15px;
+    display: flex;
+    gap: 40px;
+    padding-left: 20px;
+    height: 58px;
+    background: #eaeaea;
+    border-radius: 10px;
+}
+
+.cartitem-promobox input {
+    width: 280px;
+    height: 58px;
+    font-size: 16px;
+    background: #eaeaea;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.cartitem-promobox button {
+    height: 60px;
+    width: 50%;
+    border-radius: 10px;
+    /* margin-left: 40px; */
+    background: black;
+    color: white;
+    font-size: 22px;
+}

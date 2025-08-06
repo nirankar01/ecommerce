@@ -1,0 +1,8 @@
+.admin{
+    display:flex;
+    width: 60%;
+}
+.page-content{
+    margin: 10px;
+    padding: 5px;
+}
